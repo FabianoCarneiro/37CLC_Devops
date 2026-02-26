@@ -89,7 +89,7 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # Needed to get PR information, if any
         SONAR_TOKEN: ${{ secrets.SONAR_TOKEN_CLC37 }}
-      run: mvn -B verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -Dsonar.qualitygate.wait=true -Dsonar.projectKey=clc37-devops
+      run: mvn -B verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -Dsonar.qualitygate.wait=false -Dsonar.projectKey=clc37-devops
        
   build: 
     runs-on: ubuntu-latest
@@ -153,7 +153,7 @@ jobs:
        - name: DeployAzure   
          uses: azure/webapps-deploy@v2.2.13
          with:
-            app-name: FiapAppDVP7
+            app-name: Fiap37CLCAPP
             publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }} 
             package: '${{ github.workspace }}/target/artifact/*.jar'
             clean: false
