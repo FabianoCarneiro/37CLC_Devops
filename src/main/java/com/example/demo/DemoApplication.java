@@ -62,9 +62,9 @@ public class DemoApplication {
 		return "Turma 9 MBA Cloud";
 	}
 
-	@GetMapping("/7DVPR")
+	@GetMapping("/37CLC")
 	String DVP7(){
-		return "Turma 7 MBA DEVOPS";
+		return "Turma 37 MBA CLOUD FIAP";
 	}
 	
 }	
